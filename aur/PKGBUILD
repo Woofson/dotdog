@@ -1,6 +1,6 @@
 # Maintainer: Bolt J Woofson <https://github.com/Woofson>
 pkgname=dotdog-git
-pkgver=3.0.2.r0.g8fb1ae5
+pkgver=3.0.2.r0.g6e81690
 pkgrel=1
 pkgdesc="DotDog 🐶 - Modern dotfile compositor with git versioning & DotDog TUI (formerly Dot Matrix)"
 arch=('x86_64')
